@@ -1,0 +1,25 @@
+# frontend
+cloud-ems-frontend/
+
+# backend
+cloud-ems-backend/
+
+# logs
+.logs/
+
+# pids
+.dev-pids
+
+# .serena
+.serena/
+
+# CLAUDE
+CLAUDE.md
+.claude/
+
+# GEMINI
+GEMINI.md
+.gemini/
+
+# IDE
+.vscode/
